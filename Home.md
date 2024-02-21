@@ -13,7 +13,7 @@ This software utilizes 2D averages and their corresponding alignment information
 * Capable of analyzing biological membranes of any shape, including simple lines and arcs, as well as more complex shapes like S or W curves;
 * Accurately locates and subtracts biological membrane signals;
 * Utilizes GPU and CUDA acceleration to enhance computational speed;
-* Features a user-friendly GUI for ease of use.
+* Features a user-friendly GUI.
 
 ## Requirements
 
@@ -22,7 +22,7 @@ This software utilizes 2D averages and their corresponding alignment information
 
 ## Installation
 
-For specific installation methods, please refer to the installation section of the document.
+Please refer to the installation section of the wiki.
 
 ## Usage
 
@@ -30,11 +30,11 @@ This software has a user-friendly GUI. To use this software, simply type:
 
 ```bash
 
-MemXTerminator gui
+MemXTerminator gui &
 
 ```
 
-For detailed usage tutorials, please refer to the documentation.
+For detailed tutorials, please refer to the wiki page.
 
 ## License
 
