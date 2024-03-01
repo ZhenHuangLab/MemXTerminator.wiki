@@ -17,12 +17,16 @@ This software utilizes 2D averages and their corresponding alignment information
 
 ## Requirements
 
-* This software requires a GPU and CUDA acceleration, necessitating the installation of CUDA drivers and libraries, as well as the cupy library.
-* In some cases, [pyem](https://github.com/asarnow/pyem) is also needed to convert cryoSPARC’s `.cs` files to Relion’s `.star` format for processing.
+* This software requires a GPU and CUDA acceleration. So, the installation of CUDA drivers and libraries is necessary.
+* [pyem](https://github.com/asarnow/pyem) is also needed to convert cryoSPARC’s `.cs` files to Relion’s `.star` format for processing.
+
+## Wiki
+
+This software has a very accessible [wiki](https://zhenhuanglab.github.io/MemXTerminator/) for better tutorial organization.
 
 ## Installation
 
-Please refer to the installation section of the wiki.
+For specific installation methods, please refer to the [wiki installation section](https://zhenhuanglab.github.io/MemXTerminator/tutorials/installation/).
 
 ## Usage
 
@@ -34,7 +38,7 @@ MemXTerminator gui &
 
 ```
 
-For detailed tutorials, please refer to the wiki page.
+For detailed usage tutorials, please refer to the [wiki usage section](https://zhenhuanglab.github.io/MemXTerminator/tutorials/usage/).
 
 ## License
 
@@ -42,7 +46,7 @@ This software is licensed under GPL v3.0.
 
 ## Acknowledgement
 
-Thanks to Jack Zhang@Yale MBB for his guidance.
+Thanks to Jack(Kai) Zhang@Yale MBB for his guidance.
 
 ## Contributing
 
@@ -52,4 +56,4 @@ I am still working on improving this software. More exciting features are on the
 
 ## Contact
 
-If you have any questions, please contact me: zhen.victor.huang@gmail.com
+If you have any questions, please contact me: [zhen.victor.huang@gmail.com](mailto:zhen.victor.huang@gmail.com)
